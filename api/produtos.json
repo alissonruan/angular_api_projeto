@@ -1,0 +1,29 @@
+{
+  "produtos": [
+    {
+      "nome": "Iphone 17",
+      "valor": 2500,
+      "id": "1"
+    },
+    {
+      "id": "3",
+      "nome": "Iphone 16",
+      "valor": 9000
+    },
+    {
+      "nome": "Xiaomi Redmin 12",
+      "valor": 1970,
+      "id": "8a4f"
+    },
+    {
+      "nome": "Motorola Edge 40",
+      "valor": 1999,
+      "id": "ed0f"
+    },
+    {
+      "nome": "Iphone 13 Pro",
+      "valor": 3500,
+      "id": "fdfc"
+    }
+  ]
+}
